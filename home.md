@@ -1,20 +1,5 @@
 The overarching goal of this project is to create support for analyzing Mac OS X files in the Cuckoo Sandbox (<a>http://cuckoosandbox.org/</a>). When this was done in the summer of 2014, Cuckoo had no analysis capabilities on Mac, but it could be installed on a host Mac. The main scope of the project was to add in a darwin analyzer to work with the existing framework.
 
-# Timeline for Open-Sourcing
-* 07/08/2015 - Submitted Technical Advance (TA) - SD#: 13653
-* 07/10/2015 - Submitted to Review & Approval (R&A)
-* 07/16/2015 - R&A approved by DC (Doug Brown)
-* 07/21/2015 - Classification approves it pending Copyright approval 
-* 07/22/2015 - S Number request sent (TA)
-* 07/29/2015 - Authorship Memo request received and sent
-* 08/04/2015 - Detailed copyright form received
-* 08/10/2015 - Sent to DOE (TA)
-* 08/11/2015 - Revision made to remove unnecessary copyright markings
-* 08/18/2015 - Copyright paralegal asks for clarification on related/auxillary software, clarified that the listing as it stood was correct
-* 08/21/2015 - Matthew Ryder call to determine if it had already been 'disclosed', we determined it had not, which removed the bar date (originally set for 9/7)
-* ~~09/07/2014 - Potential bar date with patent attorney~~ Cancelled
-
-
 # Instructions
 * [How to Set Up Cuckoo](CuckooSetup)
 * [How to Set Up a VM](VirtualMachineSetup)
